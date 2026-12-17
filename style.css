@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 15px; }
+header { background: #2c3e50; color: white; }
+.head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+header h1 { margin: 0; font-size: 26px; }
+header h1 a { color: white; text-decoration: none; }
+.slogan { color: #bdc3c7; font-size: 13px; }
+a { color: #2980b9; }
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.card img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 4px; }
+h2 { margin-top: 10px; }
+h2 a { color: #2c3e50; text-decoration: none; }
+h2 a:hover { color: #2980b9; }
+.meta { color: #888; font-size: 13px; }
+.tag {
+    display: inline-block;
+    background: #eef2f5;
+    color: #2980b9;
+    border: 1px solid #d5dde3;
+    padding: 2px 8px;
+    font-size: 12px;
+    border-radius: 3px;
+    text-decoration: none;
+    margin: 2px;
+}
+.tag:hover, .tag.active { background: #2980b9; color: white; }
+.btn, button {
+    background: #2980b9;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn:hover, button:hover { background: #1f6391; }
+.btn-red { background: #c0392b; }
+.btn-red:hover { background: #96281b; }
+input, textarea, select {
+    border: 1px solid #ccc;
+    padding: 7px;
+    font-size: 14px;
+    font-family: Arial;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 4px 0 10px;
+    border-radius: 3px;
+}
+.search input { width: 250px; max-width: 60%; margin: 0 5px; }
+.comment {
+    background: #fafbfc;
+    border: 1px solid #e3e8ec;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 3px;
+}
+.error { color: #c0392b; }
+footer { text-align: center; color: #999; font-size: 13px; padding: 20px; }
+header .nav a { color: white; margin-left: 10px; }
+header .who { color: #ecf0f1; font-size: 14px; }
+.nav { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
